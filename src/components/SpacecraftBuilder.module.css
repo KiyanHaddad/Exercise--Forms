@@ -1,0 +1,25 @@
+.wrap {
+  width: min(920px, 100%);
+}
+
+.header h1 {
+  margin: 0 0 14px;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.panel {
+  background: #0b1220;
+  border: 1px solid #20304a;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.panel > h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #cbd5e1;
+}

@@ -1,0 +1,11 @@
+.button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #b91c1c;
+  background: #991b1b;
+  color: white;
+  cursor: pointer;
+}
+
+.button:hover { filter: brightness(1.08); }
+.button:active { transform: translateY(1px); }
